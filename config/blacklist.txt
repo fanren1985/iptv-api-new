@@ -5,11 +5,14 @@ bxtv.3a.ink
 event.pull.hebtv.com/jishi/cp
 event.pull.hebtv.com/live/live101
 207.56.13.146
+live.264788.xyz
+ali-m-l.cztv.com
 107.150.60.122
 38.75.136.137
 192.151.150.154
 173.208.212.130
 198.204.228.26
+bztv.tvbus.cc
 74.91.26.218
 204.12.221.218
 63.141.230.178
